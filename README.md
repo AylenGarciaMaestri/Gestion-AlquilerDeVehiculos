@@ -3,24 +3,14 @@
 \# 🚗 Sistema de Gestión de Alquiler de Vehículos
 
 
-
 Proyecto final desarrollado en el marco de la Tecnicatura Universitaria en Programacion, orientado a la \*\*gestión integral de vehículos de alquiler temporario\*\*.  
-
 El sistema permite administrar vehículos, reservas, alquileres, pagos y disponibilidad, centralizando la información y facilitando la operación del negocio.
-
-
 
 ---
 
-
-
 \## 📌 Descripción general
 
-
-
 El objetivo del proyecto es brindar una solución informática que permita:
-
-
 
 \- Registrar y administrar \*\*vehículos disponibles para alquiler\*\*
 
@@ -33,22 +23,13 @@ El objetivo del proyecto es brindar una solución informática que permita:
 \- Centralizar la información de forma segura y estructurada
 
 
-
 El sistema fue desarrollado bajo una \*\*arquitectura cliente-servidor\*\*, separando responsabilidades entre base de datos, backend y frontend.
-
-
 
 ---
 
-
-
 \## 🧱 Arquitectura del sistema
 
-
-
 El proyecto está compuesto por tres capas principales:
-
-
 
 \### 🗄️ Base de Datos
 
@@ -117,7 +98,6 @@ El proyecto está compuesto por tres capas principales:
 \## 🧩 Funcionalidades principales
 
 
-
 \- 📋 Gestión de vehículos
 
 \- 📆 Registro de reservas
@@ -131,13 +111,10 @@ El proyecto está compuesto por tres capas principales:
 \- 🔍 Visualización de información detallada
 
 
-
 ---
 
 
-
 \## 🛠️ Tecnologías utilizadas
-
 
 
 \*\*Backend\*\*
@@ -187,14 +164,11 @@ El proyecto está compuesto por tres capas principales:
 \- \*\*Baravino Marco Ticiano\*\*
 
 
-
 \- \*\*Busceni valentina\*\*
 
 
-
 \- \*\*Carballo Juarez Mateo\*\*  
-
-&nbsp;    
+   
 
 \- \*\*Garcia Maestri Aylen\*\*  
 
